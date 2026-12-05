@@ -1,0 +1,3 @@
+student name: Lala ji
+subject: Devops
+marks: 0
